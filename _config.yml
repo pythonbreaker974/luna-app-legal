@@ -1,0 +1,11 @@
+title: Luna App — Legal
+description: Privacy Policy and Terms of Service for the Luna kids' English-learning iOS app
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - "*.md"
