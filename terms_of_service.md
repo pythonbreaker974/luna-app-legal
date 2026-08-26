@@ -1,6 +1,6 @@
 # Luna Terms of Service
 
-Last updated: 2026-04-25
+Last updated: 2026-08-26
 
 ## Acceptance
 
@@ -12,22 +12,19 @@ Luna is provided for personal, non-commercial use by you and the children in you
 
 - Reverse engineer, decompile, or disassemble the app
 - Resell, sublicense, or redistribute the app
-- Use the app in a way that violates Apple's App Store terms
+- Use the app in a way that violates the App Store or Google Play terms
 
-## In-App Purchases
+## Free access
 
-- Purchases are non-consumable: you own them permanently on your Apple ID
-- All purchases require parental authorization through both our in-app parent gate and Apple's standard purchase confirmation
-- Pricing is set in your local currency by Apple
-- Refund requests are handled through Apple's standard refund process — please contact Apple Support directly
+Luna does not contain in-app purchases, subscriptions, advertising, or paid content packs. All learning content bundled with the app is available at no additional charge. Learning progress, earned stars, and reward-room items are part of play and have no cash value.
 
-## Restoring purchases
+## App updates
 
-You can restore previous purchases at any time through the "Restore Purchases" option in the Parent Zone of the app. Restoration requires that you sign in with the same Apple ID that made the original purchase.
+Luna checks the device's official App Store or Google Play service for newer versions. A newer version may be required before learning continues so every family receives important safety and compatibility fixes. The store action is protected by a parent gate. Luna continues to work when the version check is unavailable or the device is offline.
 
-## Family Sharing
+## Optional Apple Game Center
 
-In-app purchases support Apple's Family Sharing feature where applicable. Family members on the same Apple Family group can access content purchased by any member.
+On Apple devices, a parent may enable Game Center from Luna's parent-gated Parent Zone. Apple manages Game Center accounts, player profiles, leaderboards, achievements, challenges, activities, and invitations under Apple's terms and privacy policy. Luna stars, scores, and achievements have no cash value. A parent can stop future Luna progress syncing from Parent Zone.
 
 ## No warranty
 
@@ -35,7 +32,7 @@ The app is provided "as is" without warranty of any kind. We do not guarantee th
 
 ## Limitation of liability
 
-Our liability for any claim related to the app is limited to the amount you paid for the app and any in-app purchases you made.
+To the maximum extent permitted by applicable law, we are not liable for indirect, incidental, or consequential loss arising from use of the app.
 
 ## Changes to these terms
 
@@ -43,8 +40,11 @@ If we change these terms, we will update the "Last updated" date and ship the ne
 
 ## Governing law
 
-These terms are governed by the laws of the jurisdiction in which the app is offered through the App Store.
+These terms are governed by the laws of the jurisdiction in which the app is offered through the App Store or Google Play.
 
 ## Contact
 
-For questions about these terms, please contact us through the App Store support link for this app.
+For questions about these terms, please contact us through:
+
+- The App Store or Google Play support link for this app, or
+- Our Instagram (parent-gated link inside Luna's Parent Zone)
