@@ -1,24 +1,23 @@
 ---
 layout: default
-title: Luna App — Legal
+title: Luna Kids English
 ---
 
-# Luna App
+# Luna Kids English
 
-Luna is a kids' English-learning iOS app. This site hosts the legal documents
-required for the App Store listing.
+Luna helps children practice English through tracing, spelling and other short activities. It’s available on the [App Store](https://apps.apple.com/qa/app/luna-kids-english/id6763842213) and [Google Play](https://play.google.com/store/apps/details?id=com.ahmedalemadi.luna_app).
 
-## Documents
+## Information for parents
 
-- [Privacy Policy](privacy_policy.html)
-- [Terms of Service](terms_of_service.html)
+- [Privacy policy](privacy_policy.html) — What Luna saves, how optional features work and how to remove a child’s name.
+- [Terms of service](terms_of_service.html) — The terms for using Luna.
 
-## About
+## Progress and sharing
 
-Luna does not collect, store, or share any personal information about
-children or their guardians. There are no user accounts, no analytics,
-no third-party advertising SDKs, and no social features. Everything
-happens on the device.
+Luna saves progress on the device by default. A first name is optional. If you enter one, it can appear in greetings, writing practice and certificates. You can edit or remove it in **Parent Zone → Your Child’s Name**.
 
-For questions, please contact us through the App Store support link
-for this app.
+On iPhone and iPad, parents can choose to sync scores and achievements with Apple Game Center. Sharing a certificate requires a parent check. You choose whether to save it, send it or cancel.
+
+## Contact
+
+For help, use the support link on Luna’s store listing or the contact link in Parent Zone.

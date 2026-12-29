@@ -1,6 +1,6 @@
 # Luna Privacy Policy
 
-Last updated: 2026-08-26
+Last updated: 2026-12-23
 
 ## Summary
 
@@ -18,10 +18,9 @@ Luna is a kids' English-learning app designed for children. It is distributed th
 
 ## What stays on your device
 
-The app stores your child's learning progress, stars earned, preferences, and an optional first name you enter during setup (used only to greet your child in the app) locally on your device using a private on-device database. By default, this data:
+Luna saves learning progress, stars, preferences and an optional first name in a private database on this device. You can leave the name blank during setup. If entered, it appears in greetings, in Parent Zone, in Write Name practice and on earned certificates, including certificate images you choose to share. We do not receive the name.
 
-- Is not transmitted to us
-- Is automatically deleted when you uninstall the app
+To change or remove the name without losing progress, open **Parent Zone**, choose **Your Child's Name**, edit or clear the field and tap **Save**. Do this before opening Certificates if you want an image without the name. Removing the name does not recall images already saved or sent.
 
 ## Optional Apple Game Center
 
@@ -37,7 +36,7 @@ Parents can stop future Luna progress syncing at any time from Parent Zone. Disa
 
 ## Parent-controlled certificate sharing
 
-The parent-gated Certificates screen can create a certificate image from on-device progress. If you entered an optional child first name, that name may appear on the certificate. Luna does not upload the image. Only when a parent taps **Share certificate** does Luna open the device's standard share sheet so the parent can choose whether and where to send or save it.
+Certificates are created from local progress. Check the name shown on the certificate before sharing. After you tap **Share certificate** and pass the parent check, Luna prepares a temporary certificate image on the device and hands it to the system share sheet. You decide whether to cancel, save or send it. Luna does not upload it.
 
 Once a parent selects another app or service from the share sheet, that provider's privacy policy applies. Parents can remove the child's name in Parent Zone before creating or sharing a certificate.
 
